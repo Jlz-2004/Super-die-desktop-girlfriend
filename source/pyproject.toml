@@ -1,0 +1,17 @@
+[project]
+name = "my-rain-friend"
+version = "0.0.9"
+description = "你不知道你是我最亲爱的雨"
+requires-python = ">=3.13"
+dependencies = [
+    "pillow>=12.3.0",
+]
+
+[project.urls]
+Homepage = ""
+Source = ""
+
+[tool.pyinstaller]
+name = "我的雨"
+console = false
+icon = "icon.ico"
